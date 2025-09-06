@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>landing page</title>
+</head>
+<style>
+    body {
+        text-align: center;
+
+    }
+    nav {
+        background-color: bisque;
+        padding: 10px;
+    }
+    ul {
+        list-style-type: none;
+        margin: 0px;
+        padding: 0px;
+        overflow: hidden;
+    }
+    li {
+        float: left;
+    }
+
+    a {
+        display: block;
+        padding: 8px;
+    }
+
+    li a:hover {
+        background-color: pink;
+    }
+    ul li a {
+        text-decoration: none;
+    }
+</style>
+<body>
+  <nav>
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+    <li><a href="contact.html">CONTACT</a></li></ul>
+  </nav>
+  <h2>interesting information</h2> <img src="tiger.jpg"/>
+  <br />
+  <button onclick="tiger()">READ MORE!</button> <p id="tiger-info"> </p> <img src="lion111.jpg" />
+    <br />
+    <button onclick="lion()">READ MORE!</button>
+    <p id="lion-info"></p>
+
+    <script>
+        function tiger() {
+            document.getElementById("tiger-info").innerHTML =
+            "the tiger (panthera trigis) is the largest and most recognizable member of the cat family ,known for its distribution"
+        }
+
+        function lion() {
+            document.getElementById("lion-info").innerHTML = "A lion is a large, muscular wild cat (panterea leo) with a muscular build, a tawny coat, and, in adult males,"
+        }
+    </script>
+</body>
+</html>
